@@ -16,6 +16,12 @@
                 "max_format": 100
             },
             {
+				"directory": "_1.21.2",
+                "formats": [42, 100], 
+                "min_format": 42,
+                "max_format": 100
+            },
+            {
 				"directory": "_1.21.6_shaders",
                 "formats": [57, 100], 
                 "min_format": 57, 

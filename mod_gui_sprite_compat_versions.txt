@@ -1,0 +1,6 @@
+Only mods that have changed are recorded. Mods that have not changed (or that apply to both old and new versions) are not written in.
+
+The version number after each mod below is the first version to use the Sprite system.
+
+1.Enchanting Infuser 1.21
+2.Shulker Box Tooltip 1.21.2/1.21.3

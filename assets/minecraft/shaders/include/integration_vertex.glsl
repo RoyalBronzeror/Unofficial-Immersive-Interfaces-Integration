@@ -3,6 +3,7 @@
 vec2 g_atlasSize;
 vec2 g_corner;
 vec2 g_texCoord;
+flat out int g_id;
 
 //==========Utils==========
 
@@ -64,9 +65,19 @@ bool colorMatches(int colorCode, int target, float texelInset, sampler2D Sampler
 
 }
 
+//==========
+
+// bool probeBoundary() {
+
+    
+
+// }
+
 //==========Main==========
 
 Data integration(mat4 ProjMat, float GameTime, sampler2D Sampler0, vec3 Position, vec2 texCoord0) {
+    
+    g_id = 0;
     
     vec3 pos = Position;
     vec2 texCoord = texCoord0;
@@ -109,6 +120,12 @@ Data integration(mat4 ProjMat, float GameTime, sampler2D Sampler0, vec3 Position
             pos.xy += (signs * vec2(220, 185));
                     
         }
+        
+        // if (colorMatches(0, 253, 0.0, Sampler0)) { // Shulker Box Tooltip
+        
+            // pos.xy += (signs * vec2(30));
+                    
+        // }
     
     }
     
@@ -321,6 +338,13 @@ Data integration(mat4 ProjMat, float GameTime, sampler2D Sampler0, vec3 Position
             }
             
             if (colorMatches(1, 5, 0.0, Sampler0)) pos.xy += signs * vec2(4); // Repair Button
+        
+        }
+        
+        if (colorMatches(0, 253, 0.0, Sampler0)) { // Shulker Box Tooltip
+        
+            g_id = 253;
+            pos.xy += signs * vec2(10);
         
         }
     

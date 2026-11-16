@@ -5,7 +5,7 @@
 #moj_import <globals.glsl>
 #moj_import <projection.glsl>
 #moj_import <interfaces.glsl>
-#moj_import <integration.glsl>
+#moj_import <integration_vertex.glsl>
 
 in vec3 Position;
 in vec2 UV0;

@@ -1,7 +1,7 @@
 #version 150
 
 #moj_import <interfaces.glsl>
-#moj_import <integration.glsl>
+#moj_import <integration_vertex.glsl>
 in vec3 Position;
 in vec2 UV0;
 in vec4 Color;
