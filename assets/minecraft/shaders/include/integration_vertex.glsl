@@ -344,7 +344,7 @@ Data integration(mat4 ProjMat, float GameTime, sampler2D Sampler0, vec3 Position
         if (colorMatches(0, 253, 0.0, Sampler0)) { // Shulker Box Tooltip
         
             g_id = 253;
-            pos.xy += signs * vec2(10);
+            pos.xy += signs * vec2(3.0);
         
         }
     

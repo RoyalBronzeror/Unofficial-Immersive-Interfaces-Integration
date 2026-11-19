@@ -11,7 +11,7 @@ in vec4 vertexColor;
 out vec4 fragColor;
 
 void main() {
-    vec4 color = texture(Sampler0, texCoord0) * vertexColor;
+    vec4 color = integration_fragment(texCoord0, Sampler0) * vertexColor;
     if (color.a == 0) {
         discard;
     }
