@@ -4,6 +4,7 @@ vec2 g_atlasSize;
 vec2 g_corner;
 vec2 g_texCoord;
 flat out int g_id;
+out vec2 v_logicPos;
 
 //==========Utils==========
 
@@ -120,12 +121,6 @@ Data integration(mat4 ProjMat, float GameTime, sampler2D Sampler0, vec3 Position
             pos.xy += (signs * vec2(220, 185));
                     
         }
-        
-        // if (colorMatches(0, 253, 0.0, Sampler0)) { // Shulker Box Tooltip
-        
-            // pos.xy += (signs * vec2(30));
-                    
-        // }
     
     }
     
@@ -344,7 +339,10 @@ Data integration(mat4 ProjMat, float GameTime, sampler2D Sampler0, vec3 Position
         if (colorMatches(0, 253, 0.0, Sampler0)) { // Shulker Box Tooltip
         
             g_id = 253;
-            pos.xy += signs * vec2(3.0);
+            if (corner.y == 0.0) pos.xy += signs * vec2(12.0, 25.0);
+            if (corner.y == 1.0) pos.xy += signs * vec2(12.0, 7.0);
+            g_texCoord = sliceUV(g_texCoord, corner, atlasSize, vec2(400.0, 1100.0), vec2(0.0), vec2(0.5, 100.0 / 1100.0));
+            v_logicPos = Position.xy;
         
         }
     
